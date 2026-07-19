@@ -1,0 +1,14 @@
+langchain
+langchain-core
+langchain-groq
+
+langchain-community
+langchain-huggingface
+datasets
+pandas
+sentence-transformers
+scikit-learn
+faiss-cpu
+transformers
+python-dotenv
+keybert
